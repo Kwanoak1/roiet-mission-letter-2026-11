@@ -61,10 +61,6 @@
     .film h2 { text-align: center; }
     video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b201b; }
     .film figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem .8rem; color: #e9dfc9; margin-top: .65rem; }
-    footer { padding: 1.15rem clamp(1.25rem, 5vw, 4.7rem); background: var(--cream); border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
-    summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; }
-    details p { margin-top: .45rem; }
-    details blockquote { margin: .7rem 0; padding-left: .85rem; border-left: 2px solid #ab713d; }
     @media (max-width: 47rem) {
       .cover { grid-template-columns: 1fr; }
       .cover-photo { min-height: 0; aspect-ratio: 16 / 10; }
@@ -82,7 +78,7 @@
       .cover h1 { font-size: 1.7rem; }
       .subtitle { color: var(--ink); }
       .cover-photo { min-height: 8rem; }
-      .cover-photo figcaption, .cover-photo::after, .cover-actions, .story-photo, .film, footer { display: none; }
+      .cover-photo figcaption, .cover-photo::after, .cover-actions, .story-photo, .film { display: none; }
       .body { width: 100%; padding: 1rem 0 0; }
       .greeting { font-size: 1rem; }
       .story { display: block; margin-top: 1rem; }
@@ -166,14 +162,6 @@
       </section>
     </div>
 
-    <footer>
-      <details>
-        <summary>소식지 참고 샘플</summary>
-        <p>JDM 대전지구의 2026년 11월 소식지를 참고해 다시 쓴 인사말입니다.</p>
-        <blockquote>한 해를 마무리하는 달을 앞두고, 하나님께서 지난 시간에 베푸신 은혜를 돌아봅니다. 함께 기도해 주신 동역자 여러분께 감사드리며 대전지구의 11월 소식을 전합니다.</blockquote>
-        <p><a href="https://pf.kakao.com/_TiExaG/115421030">카카오톡채널 원본 소식지 보기</a></p>
-      </details>
-    </footer>
   </main>
 </body>
 </html>

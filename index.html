@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="서관옥이 전하는 2026년 11월 태국 로이엣 의료선교와 침술 봉사 이야기">
+  <title>태국 로이엣에서 온 선교편지 · 서관옥</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #18332d;
+      --deep: #132e28;
+      --muted: #52615a;
+      --cream: #fbf7eb;
+      --gold: #f2cf8f;
+      --line: #e0dac9;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', system-ui, sans-serif;
+      line-height: 1.8;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body, h1, h2, p, figure { margin: 0; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-underline-offset: .22em; }
+    :focus-visible { outline: 3px solid #ba743b; outline-offset: 5px; }
+    [id] { scroll-margin-top: 1rem; }
+    .paper { width: min(100%, 92rem); margin-inline: auto; background: #fffdf8; }
+    .masthead { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding: .75rem clamp(1.25rem, 5vw, 4.7rem); color: var(--ink); background: var(--cream); border-bottom: 1px solid var(--line); }
+    .masthead strong { letter-spacing: -.045em; }
+    .masthead time { color: var(--muted); font-size: .9rem; }
+    .cover { display: grid; grid-template-columns: minmax(17rem, 2fr) minmax(0, 3fr); color: #fffdf6; background: var(--deep); }
+    .cover-copy { z-index: 1; align-self: center; padding: clamp(1.7rem, 5vw, 4.7rem); word-break: keep-all; }
+    .cover h1 { margin-bottom: .85rem; font-size: clamp(2.2rem, 4.8vw, 4.4rem); line-height: 1.14; letter-spacing: -.07em; }
+    .subtitle { color: #f2dcaf; font-size: clamp(1rem, 1.8vw, 1.2rem); }
+    .cover-actions { display: flex; flex-wrap: wrap; gap: .55rem 1rem; align-items: center; margin-top: 1.45rem; }
+    .cover-actions a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 700; font-size: .92rem; }
+    .cover-actions .primary { padding: .35rem .9rem; background: var(--gold); color: #222c24; text-decoration: none; border-radius: .3rem; }
+    .cover-actions .primary:hover { background: #ffe3a9; }
+    .cover-photo { position: relative; min-height: 26rem; isolation: isolate; overflow: hidden; }
+    .cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 73% 57%; transform: scale(1.16); transform-origin: 90% 62%; }
+    .cover-photo::after { content: ''; position: absolute; inset: 68% 0 0; background: linear-gradient(transparent, #10241fc9); pointer-events: none; }
+    .cover-photo figcaption { position: absolute; z-index: 1; right: 1.2rem; bottom: .8rem; left: 1.2rem; color: #fffdf6; }
+    .ribbon { display: flex; justify-content: center; flex-wrap: wrap; gap: .2rem 1.3rem; padding: .8rem 1rem; background: #eeddb4; font-size: .9rem; font-weight: 700; text-align: center; }
+    .body { width: min(100% - 2.5rem, 72rem); margin-inline: auto; padding: clamp(2.2rem, 6vw, 5.2rem) 0; word-break: keep-all; overflow-wrap: anywhere; }
+    .greeting { max-width: 46rem; margin-inline: auto; padding: 0 0 .25rem 1.2rem; border-left: 3px solid #ab713d; font-size: clamp(1.05rem, 2vw, 1.32rem); line-height: 1.85; }
+    .story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(1.15rem, 4vw, 4rem); margin-top: clamp(2.25rem, 7vw, 5rem); }
+    .story-copy p + p { margin-top: .85rem; }
+    h2 { font-size: clamp(1.45rem, 2.7vw, 2.2rem); line-height: 1.3; letter-spacing: -.055em; margin-bottom: .7rem; }
+    .story-photo { background: #f3ead5; padding: .65rem; border: 1px solid var(--line); }
+    .story-photo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    figcaption { font-size: .875rem; color: var(--muted); }
+    .story-photo figcaption { padding: .45rem .15rem .05rem; }
+    .prayer { margin-top: clamp(2.3rem, 7vw, 5rem); padding: clamp(1.35rem, 4vw, 2.75rem); background: #e7eee5; border-top: 3px solid #527862; }
+    .prayer ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; padding: 0; margin: 1.05rem 0 0; counter-reset: petition; list-style: none; }
+    .prayer li { background: #fffdf7; border: 1px solid #d8e0d6; padding: .95rem 1rem 1.05rem; }
+    .prayer li::before { display: block; counter-increment: petition; content: counter(petition) '.'; font-family: Georgia, serif; font-size: 1.55rem; line-height: 1.25; font-weight: 700; color: #42624f; margin-bottom: .35rem; }
+    .signature { margin-top: 1.2rem; text-align: right; font-weight: 700; }
+    .film { margin-top: clamp(2.2rem, 6vw, 4.5rem); padding: clamp(1.1rem, 4vw, 2.8rem); background: var(--deep); color: #fffdf6; }
+    .film figure { max-width: 56rem; margin: 1rem auto 0; }
+    .film h2 { text-align: center; }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0b201b; }
+    .film figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .2rem .8rem; color: #e9dfc9; margin-top: .65rem; }
+    footer { padding: 1.15rem clamp(1.25rem, 5vw, 4.7rem); background: var(--cream); border-top: 1px solid var(--line); font-size: .9rem; color: var(--muted); }
+    summary { cursor: pointer; font-weight: 700; color: var(--ink); width: fit-content; }
+    details p { margin-top: .45rem; }
+    details blockquote { margin: .7rem 0; padding-left: .85rem; border-left: 2px solid #ab713d; }
+    @media (max-width: 47rem) {
+      .cover { grid-template-columns: 1fr; }
+      .cover-photo { min-height: 0; aspect-ratio: 16 / 10; }
+      .story { grid-template-columns: 1fr; }
+      .story-copy { grid-row: 1; }
+      .prayer ol { grid-template-columns: 1fr; }
+      .prayer li { display: grid; grid-template-columns: 1.4rem 1fr; gap: .5rem; }
+      .prayer li::before { margin: 0; }
+    }
+    @media print {
+      :root { background: #fff; }
+      .paper { width: 100%; }
+      .cover { grid-template-columns: 1fr 1fr; background: #fff; color: var(--ink); }
+      .cover-copy { padding: .6rem; }
+      .cover h1 { font-size: 1.7rem; }
+      .subtitle { color: var(--ink); }
+      .cover-photo { min-height: 8rem; }
+      .cover-photo figcaption, .cover-photo::after, .cover-actions, .story-photo, .film, footer { display: none; }
+      .body { width: 100%; padding: 1rem 0 0; }
+      .greeting { font-size: 1rem; }
+      .story { display: block; margin-top: 1rem; }
+      .prayer { display: block; margin-top: 1rem; }
+      .prayer ol { display: block; }
+      .prayer li { border: 0; padding: .2rem; break-inside: avoid; }
+      h2 { break-after: avoid; font-size: 1.15rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <div class="masthead">
+      <strong>서관옥 선교편지</strong>
+      <time datetime="2026-11">2026년 11월</time>
+    </div>
+    <header class="cover">
+      <div class="cover-copy">
+        <h1>태국 로이엣에서<br>온 선교편지</h1>
+        <p class="subtitle">침술로 만난 로이엣의 이웃들</p>
+        <nav class="cover-actions" aria-label="선교편지 바로가기">
+          <a class="primary" href="#video">사역 영상 보기</a>
+          <a href="#letter">편지 읽기</a>
+        </nav>
+      </div>
+      <figure class="cover-photo">
+        <img src="roiet-media/roiet-treatment.jpg" width="1440" height="810" fetchpriority="high" alt="흰 가운을 입은 서관옥이 의자에 앉아 어르신의 손을 잡고 살피는 침술 봉사 장면">
+        <figcaption>로이엣 교회에서 침술 봉사 중인 서관옥</figcaption>
+      </figure>
+    </header>
+    <p class="ribbon"><span>태국 동북부 로이엣</span><span>11월 22–28일</span></p>
+
+    <div class="body">
+      <article class="letter" id="letter" aria-label="서관옥 선교편지 본문">
+        <p class="greeting">기도로 함께해 주시는 교회와 동역자 여러분, 평안하신지요. 한 해를 돌아보며 하나님께서 베풀어 주신 은혜에 감사드립니다. 지난 11월, 태국 동북부 로이엣에서 현지 성도들과 함께한 의료선교 소식을 전합니다. 멀리서도 마음을 모아 기도해 주셔서 고맙습니다.</p>
+
+        <section class="story" aria-labelledby="journey">
+          <div class="story-copy">
+            <h2 id="journey">로이엣에서 함께한 의료선교</h2>
+            <p>11월 22일부터 28일까지 태국 로이엣에서 의료선교에 함께했습니다. 로이엣 언약교회에 도착한 첫날 저녁에는 현지 성도들과 함께 예배드리고 식탁에 둘러앉아 인사를 나누었습니다. 일정 동안 말씀과 기도로 하루를 열고, 교회와 마을에서 이웃들을 만났습니다.</p>
+          </div>
+          <figure class="story-photo">
+            <img src="roiet-media/roiet-arrival.jpg" width="1440" height="810" loading="lazy" alt="파란 하늘 아래 비행기에서 내리는 사람들">
+            <figcaption>로이엣으로 향한 여정</figcaption>
+          </figure>
+        </section>
+
+        <section class="story" aria-labelledby="ministry">
+          <figure class="story-photo">
+            <img src="roiet-media/roiet-clinic.jpg" width="1440" height="810" loading="lazy" alt="교회 예배당에서 주민들을 맞이하는 의료선교팀">
+            <figcaption>이웃들을 맞이한 교회 진료 현장</figcaption>
+          </figure>
+          <div class="story-copy">
+            <h2 id="ministry">교회와 마을에서 만난 이웃들</h2>
+            <p>저는 침술 봉사로 함께했습니다. 교회 예배당을 찾아오신 분들을 맞이하고, 마을로 나가 야외 정자에서도 이웃들을 만났습니다. 어르신과 마주 앉아 손을 맞잡았던 순간과 진료 자리에서 현지 성도들과 웃음을 나누던 모습이 오래 기억에 남습니다.</p>
+            <p>영상에는 침술 봉사와 신학교 강의를 위해 로이엣을 찾은 동역자의 인터뷰도 담겨 있습니다. 진료 자리를 마련하고 함께해 주신 로이엣 언약교회와 현지 동역자들께 감사드립니다.</p>
+          </div>
+        </section>
+
+        <section class="prayer" aria-labelledby="prayer">
+          <h2 id="prayer">함께 기도해 주세요</h2>
+          <ol>
+            <li>진료 자리에서 만난 이웃들이 일상에서 돌봄을 받으며 몸과 마음에 평안을 누리도록 기도해 주세요.</li>
+            <li>로이엣 언약교회와 현지 성도들이 지치지 않고 이웃을 돌보며, 이번 만남을 통해 맺은 관계가 이어지도록 기도해 주세요.</li>
+            <li>앞으로의 의료선교에도 필요한 동역자와 준비를 허락하시고, 섬기는 이들에게 지혜와 건강을 주시도록 기도해 주세요.</li>
+          </ol>
+        </section>
+
+        <p class="signature">감사하며, 서관옥 드림</p>
+      </article>
+
+      <section class="film" id="video" aria-labelledby="film-title">
+        <h2 id="film-title">3분 영상으로 보는 로이엣 의료선교</h2>
+        <figure>
+          <video controls playsinline preload="metadata" poster="roiet-media/roiet-treatment.jpg" aria-labelledby="film-title">
+            <source src="roiet-media/roiet-report-web.mp4" type="video/mp4">
+            <p><a href="roiet-media/roiet-report-web.mp4">의료선교 보고 영상 열기</a></p>
+          </video>
+          <figcaption>태국어 배경음악 버전 · <a href="roiet-media/roiet-report-web.mp4">영상 파일 열기</a></figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <footer>
+      <details>
+        <summary>소식지 참고 샘플</summary>
+        <p>JDM 대전지구의 2026년 11월 소식지를 참고해 다시 쓴 인사말입니다.</p>
+        <blockquote>한 해를 마무리하는 달을 앞두고, 하나님께서 지난 시간에 베푸신 은혜를 돌아봅니다. 함께 기도해 주신 동역자 여러분께 감사드리며 대전지구의 11월 소식을 전합니다.</blockquote>
+        <p><a href="https://pf.kakao.com/_TiExaG/115421030">카카오톡채널 원본 소식지 보기</a></p>
+      </details>
+    </footer>
+  </main>
+</body>
+</html>
